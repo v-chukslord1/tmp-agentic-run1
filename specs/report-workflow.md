@@ -2,26 +2,24 @@
 
 ## Purpose
 
-TODO: Explain what the report should show.
+The report shows each customer net sales for September 2026, sales minus returns, in US cents.
 
 ## Audience
 
-TODO: Explain who the report is for, and what they will use it for.
+Finance team and account managers use it in the month-end review to follow up accounts.
 
 ## Inputs
-TODO:
-The data/customer-accounts.csv file contains...
-The data/sales-transactions.csv contains...
+The data/customer-accounts.csv file contains account IDs, types and regions.
+The data/sales-transactions.csv contains transaction IDs, account IDs, dates and amounts in cents.
 
 ## Outputs
 
-TODO: 
-The customer account report will be reports/customer-account-report.csv and should contain...
-The exceptions report will be reports/exceptions.csv and should contain...
+The customer account report is reports/customer-account-report.csv with every customer, counts and net sales.
+The exceptions report is reports/exceptions.csv with entries whose customer is unknown.
 
 ## Scope
 
-TODO: Explain which month and currency the report should cover.
+September 2026 in US dollars held as cents; August and October are excluded.
 
 ## Human approval
 
